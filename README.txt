@@ -1,11 +1,12 @@
-PLUEM / MORNING CLUB — v1.0
+PLUEM Morning Club V3.0 — Real Human Edition
 
-ติดตั้งบน iPhone (PWA):
-1. แตก ZIP แล้วนำไฟล์ทั้งหมดในโฟลเดอร์เดียวกันขึ้น static HTTPS hosting (เช่น GitHub Pages หรือ Netlify).
-2. เปิด URL ที่ได้ด้วย Safari บน iPhone.
-3. กด Share > Add to Home Screen (เพิ่มไปยังหน้าจอโฮม) แล้วกด Add.
-4. เปิดแอปจากไอคอนหนึ่งครั้งขณะมีอินเทอร์เน็ต เพื่อให้โหลดไฟล์สำหรับออฟไลน์.
+UPGRADE (do NOT create a new Netlify project):
+1. On the existing iPhone home-screen app, Settings > Export JSON. Save the backup to Files/iCloud.
+2. Extract this ZIP. Upload the entire extracted folder to the Deploys tab of your EXISTING Netlify site. index.html must be at the root.
+3. Open the existing app online using the original HTTPS URL. Close and reopen if the old version is cached. Look for 3.0.
+4. Check history and achievements before starting a new workout. Import backup only if needed; import replaces data, so export current data first.
+Do not delete the old home-screen icon, clear website data, or change the hostname/protocol/port.
 
-ไม่มี server/database, ไม่ต้องสมัครบัญชีภายในแอป, ไม่มี analytics. ประวัติเก็บด้วย localStorage ของเบราว์เซอร์/เว็บแอปบนอุปกรณ์นั้น. ใช้หน้า Settings ส่งออก JSON เป็นระยะ. Safari และ Home Screen web app อาจแยกพื้นที่เก็บข้อมูลกัน; หากย้ายให้ export/import. การล้างข้อมูลเว็บไซต์ การลบแอป หรือระบบจัดการพื้นที่อาจทำให้ข้อมูลหาย. ไม่มีการซิงก์ระหว่างอุปกรณ์.
+Human video: tap the preview to load YouTube's official privacy-enhanced embed. Online only; autoplay may require another tap. Ads or embedding restrictions may occur. Original video link and offline V2 schematic always available. No external video is copied or redistributed. The source list is VIDEO_SOURCES.txt. Some clips are longer tutorials; follow your own plan, not the clip's prescribed sets/duration. Videos are chosen from published titles/descriptions/source pages, not independently reviewed frame-by-frame by a trainer. No 100% guarantee of suitability or technique.
 
-ไฟล์ index.html เปิดใน desktop browser ได้โดยตรงเพื่อทดลอง แต่การติดตั้งและ offline บน iPhone ต้องใช้ HTTPS. แอปยังไม่ได้เผยแพร่บน App Store หรือโฮสต์ออนไลน์. ภาพเป็นแผนภาพท่าทางอย่างย่อและไม่ใช่คำแนะนำรายบุคคล. สัปดาห์แรกเริ่มเบา (2 เซต); ปรับใน Settings.
+Data: V1/V2 schema version 1, storage key pluem.morning.v1, same manifest ID, and same exercise/program IDs. Only app cache version changes. No cloud sync. No real iPhone or live Netlify deployment performed here. Always retain backup.
